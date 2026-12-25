@@ -150,4 +150,4 @@ bash scripts/extract-audio.sh video.mp4 /tmp/audio medium
 
 ## License
 
-GNU General Public License v3.0 — see [LICENSE](https://github.com/bsisduck/video-analyzer-skill/blob/main/LICENSE) in the original repository.
+GNU General Public License v3.0 — see [LICENSE](LICENSE).
